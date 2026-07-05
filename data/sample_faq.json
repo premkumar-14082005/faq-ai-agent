@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the QuantumTech HyperDrive Cloud?",
+    "answer": "The HyperDrive Cloud is our signature high-dimensional data hosting platform. It uses quantum-entangled nodes to deliver instantaneous, zero-latency database syncs across interstellar sectors.",
+    "category": "Technology"
+  },
+  {
+    "question": "How do I upgrade my sector bandwidth?",
+    "answer": "You can upgrade your sector bandwidth via the HyperDrive Command Console. Navigate to the 'Warp Bandwidth' section, select your target stellar system, and choose the 'Singularity Tier' for unlimited throughput.",
+    "category": "Billing & Tier"
+  },
+  {
+    "question": "Are my quantum vaults secure against cosmic-ray decryption?",
+    "answer": "Yes. All vault storage volumes are shielded by double-layered holographic encryption matrices. Our security complies with the Intergalactic Cybernetic Safety Standard (ICSS-2099) and is immune to both standard and super-quantum decryption methods.",
+    "category": "Security"
+  },
+  {
+    "question": "What is the billing cycle for the Nebula Subscription?",
+    "answer": "Nebula Subscriptions are billed automatically on every solar cycle (equivalent to 365 Earth Standard Days). We accept Galactic Credits, Sol-Credits, and liquid helium-3 stablecoins.",
+    "category": "Billing & Tier"
+  },
+  {
+    "question": "How do I contact customer support if my sub-space transceiver fails?",
+    "answer": "If you experience sub-space transceiver failures, please locate the emergency quantum-tether beacon on your hull. Activate it by rotating the dial 90 degrees clockwise. A virtual agent hologram will deploy within 3 milliseconds.",
+    "category": "Support"
+  }
+]

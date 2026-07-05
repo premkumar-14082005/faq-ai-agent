@@ -1,0 +1,23 @@
+# Environment secrets
+.env
+
+# Python caching & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit operational folders
+.streamlit/
+
+# Local FAISS databases
+faiss_db/
+
+# OS specific files
+.DS_Store
+Thumbs.db
